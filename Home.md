@@ -2,6 +2,26 @@ Welcome to the jHardware wiki!
 
 # Roadmap
 
+### v1.x
+
+-Detection and usage of tools as sensors and lshw on linux if available.
+
+### v1.0
+
+-Cleaning and refactoring of all API
+
+### v0.8
+
+-Add GPU information
+
+-Improvement network information
+
+### v0.7
+
+-Improvement temperature sensors in Linux&Windows
+
+-Add basic display information
+
 ### v0.3
 
 -Add BIOS & Motherboard information

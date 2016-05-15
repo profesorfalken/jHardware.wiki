@@ -6,6 +6,10 @@ Welcome to the jHardware wiki!
 
 -Detection and usage of tools as sensors and lshw on linux if available.
 
+-Get installed software
+
+-List disks and USB devices
+
 ### v1.0
 
 -Cleaning and refactoring of all API

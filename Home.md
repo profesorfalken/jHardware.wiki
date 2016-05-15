@@ -28,7 +28,7 @@ Welcome to the jHardware wiki!
 
 -Add basic display information
 
-### v0.3
+### v0.3 -> RELEASED!
 
 -Add BIOS & Motherboard information
 

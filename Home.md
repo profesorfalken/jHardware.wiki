@@ -6,6 +6,8 @@ Welcome to the jHardware wiki!
 
 -Detection and usage of tools as sensors and lshw on linux if available.
 
+-In windows use openhardware monitor dll (embebed in project). Create a JSensors project???
+
 -Get installed software
 
 -List disks and USB devices

@@ -24,7 +24,7 @@ Welcome to the jHardware wiki!
 
 -Improvement network information
 
-### v0.7
+### v0.7 -> RELEASED!
 
 -Improvement temperature sensors in Linux&Windows
 

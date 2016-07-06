@@ -16,13 +16,15 @@ Welcome to the jHardware wiki!
 
 -Cleaning and refactoring of all API
 
--Improve stability and test in different systems using FXUtils as a front.
+-Improve stability and test in different systems using FXUtils??? as a front.
 
 ### v0.8
 
 -Add GPU information
 
 -Improvement network information
+
+-Use jSensors for temperature
 
 ### v0.7 -> RELEASED!
 

@@ -18,7 +18,7 @@ Welcome to the jHardware wiki!
 
 -Improve stability and test in different systems using FXUtils??? as a front.
 
-### v0.8
+### v0.8 -> RELEASED!
 
 -Add GPU information
 
